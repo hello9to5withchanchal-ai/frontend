@@ -10,7 +10,7 @@
     "lint": "tsc -b --noEmit",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "cp dist/index.html dist/404.html && gh-pages -d dist"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
