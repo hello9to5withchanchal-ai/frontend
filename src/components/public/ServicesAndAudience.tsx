@@ -42,7 +42,7 @@ export function ServicesAndAudience({
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Reveal className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div className="max-w-2xl">
-              <p className="mb-2 text-[11px] font-extrabold uppercase tracking-[2px] text-[var(--gold)]">
+              <p className="mb-2 text-[11px] font-extrabold uppercase tracking-[2px] text-[var(--gold-text)]">
                 WHAT WE HELP WITH
               </p>
               <h2
@@ -135,7 +135,7 @@ export function ServicesAndAudience({
             {WHO_CAN_JOIN_ITEMS.map((item, idx) => (
               <Reveal key={item.title} delayMs={idx * 40}>
                 <div className="editorial-shadow h-full rounded-2xl border border-white/80 bg-white p-5 transition hover:-translate-y-0.5 hover:border-[var(--gold)]">
-                  <div className="font-mono-num mb-2 text-xs font-bold text-[var(--gold)]">
+                  <div className="font-mono-num mb-2 text-xs font-bold text-[var(--gold-text)]">
                     {String(idx + 1).padStart(2, '0')}
                   </div>
                   <h3 className="mb-1.5 text-base font-bold text-[var(--navy)]">{item.title}</h3>
@@ -155,6 +155,8 @@ export function ServicesAndAudience({
               <img
                 src={DEFAULT_MENTORSHIP_IMAGE}
                 alt="One-on-one career mentorship session"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover object-top"
               />
             </div>
